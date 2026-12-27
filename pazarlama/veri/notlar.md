@@ -207,3 +207,131 @@ Teknoloji hızla ilerliyor: şirket yeni teknolojiye **hemen mi geçmeli, beklem
 3. **Yayın içi reklamlar:** TV ölmedi; YouTube, Twitch, Netflix gibi platformlara geçti. Yayının **başında, ortasında, sonunda** çıkar. Twitch genelde herkese benzer reklam gösterir (programatik az); YouTube çerezlerle hedefler. TV kanallarının online sürümlerindeki reklamlar TV'dekinden ayrıdır (ayrı ücret). Ürün yerleştirme de bir türdür.
 - **Atlanabilir video reklam (YouTube, 2012) ve "gerçek görüş" (TrueView):** ilk birkaç saniyeden sonra **"Reklamı atla"** düğmesi.
   - **Faydaları:** 1) reklamı yalnızca **ilgilenenler izler**; 2) **süre sınırı kalkar** (atlanmayan 1,5 saatlik reklam bile oynayabilir); 3) **fiyatlandırma faydası:** reklamveren yalnızca atlanmadan izlenen reklam için öder. YouTube'u, tüketiciyi (bıktırmaz) ve reklamvereni korur. Atlarsan yayıncı da kazanmaz.
+
+
+# Ders 6 — Sosyal medya pazarlaması
+*Kaynak: "Pazarlamasal" kaydı (vize sonrası).*
+
+## Sosyal medyanın doğuşu
+- Sosyal medya bir anda var olmadı: insanlar "televizyon izlemiyorum" dedi ama aslında **televizyonun yeri ve adı değişti** — bugünkü televizyonun adı sosyal medya.
+- **Web 1.0** tek yönlüydü (iletişim A'dan B'ye, e-posta gibi; etkileşim yok). 1998–99'dan itibaren mesajlaşma ve sohbetle etkileşim yaygınlaştı, sosyal medya olgunlaştı.
+- **İlk örnek: BBS (bulletin board sistemleri)** — 1970'lerden 1990'lara, tüketiciler değil yazılımcılar kod ve veri paylaşıyordu; internetle birlikte terk edildi.
+- Kronoloji: **LinkedIn (2003)** — iş bulma/profesyonel ağ; **MySpace** — Facebook'tan önceki sosyal ağ; **Facebook (2004)**; **Twitter (2006)**. **Google+** başarısız oldu (bütün kullanıcıları aynı sepete koydu, konumlandırma karmaşıktı) → Google sosyal medyayı **satın alarak** yürüdü (YouTube). "Yapamıyorsan parayla alırsın": Facebook WhatsApp ve Instagram'ı aldı; **TikTok** Avrupa'daki **Musical.ly**'yi alıp birleştirdi; **Vine** kayboldu.
+- Bugün sosyal medya televizyonun yerini tamamen aldı; TV çoğu evde internete bağlı bir ekran.
+
+## İnsanlar sosyal medyada ne yapar?
+1. **Yakın çevreyle** (aile, arkadaş) iletişim ve içerik paylaşımı
+2. **Uzak çevreyle**, ortak ilgi alanları üzerinden iletişim (profil açıksa tanımadıklar da görür)
+3. **Başkalarının içeriklerine katkı** (beğeni, yorum, tartışma, paylaşım)
+- İçerik: haber, özgün yazı, dedikodu… her türlü.
+- **Word of mouth (ağızdan ağıza pazarlama):** yakın çevreden ya da güvenilen birinden gelen referans **reklamdan daha inandırıcıdır** (reklamdaki ünlünün söylediğine artık kimse inanmıyor). Fenomenler bu yüzden "gerçekten kullandım" tadında reklam yapar; artık **#reklam / ücretli içerik** etiketi zorunlu.
+- **Para kazanma:** asıl yöntem hâlâ **reklam**; ek olarak **abonelik** (mavi tik). Pazar bölümlendirme mantığı: para veren aboneliği alır, vermeyen reklam izleyerek kazandırır.
+
+## Şirketler sosyal medyada olmalı mı?
+- Soru "girelim mi?" değil, **"hangisine girelim?"**: **müşteriniz sosyal medyadaysa siz de orada olmalısınız** ve **hedef kitlenizin bulunduğu mecrada** faaliyet göstermelisiniz (öğrenciler TikTok'taysa üniversitenin de TikTok hesabı olmalı).
+- **Sosyal medya yereldir (küreselin karşıtı):** her bölgenin kendi mecrası var — Çin: **Sina Weibo** (Çince olduğu için dışarıdan katılım yok), WeChat; Kore: **KakaoTalk**; bazı Avrupa ülkeleri: **Viber**. Nerede faaliyet gösteriyorsan oranın sosyal medyasını öğrenmek zorundasın. Asya'nın baskınlığı: ucuz teknoloji üreticisi olması ve **kalabalık nüfus** (Çin + Hindistan ≈ 2+ milyar vs Avrupa). Bu çeşitlilik hem **fırsat** hem **tehdit**.
+- Sosyal medyayı büyüten iki etken: **mobilite** (telefon her yerde → konuma göre her yerde reklam alabilen tüketici) ve **az dikkat gerektirmesi** (kaydır-geç, odaklanmadan kullanılabilir).
+
+## Şirketin sosyal medyadaki davranışı
+- **Çok konuşmayın:** her yoruma cevap yazmak itibarsızlaştırır ve basitleştirir; ama **her şeye sessiz de kalmayın**. Sosyal medyayı **yönlendirmeye çalışmayın**; arada bir, önemli yorumlara **basit bir katılımcı gibi** (teşekkür, yönlendirme) cevap verin. **Müşteriyle tartışmaya asla girmeyin.**
+- *Küflü çikolata vakası:* bir yöneticinin müşteriyle tartışması itibar kaybına, yöneticinin görevi bırakmasına ve ürünlerin raflardan toplanmasına yol açtı — hiç cevap verilmeseydi bir şey olmayacaktı.
+- **Sosyal medyada müşteri hizmetleri:** çağrı merkezi hafta içi 10–16 çalışır, süreç 3–5 gün sürer; sosyal medyada müşteri **anında** cevap bekler. 3–4 saat cevap gelmezse sinirlenir, başkaları da katılır → **linç**, olumsuz veri. Yapacaksanız **7/24 personel**; yapamayacaksanız sosyal medyaya karıştırmayıp çağrı merkezine yönlendirin.
+- **Marka kişiliğine uygun davranın:** sosyal medyadaki dil reklamlardaki kişilikle aynı olmalı (çocuk markası neşeli; otobüs firması saygılı; erkek takım elbise markası maskülen; feminen marka feminen). İki karakterli davranış müşteriyi kaçırır.
+- **Sosyal medyada keşfete düşmek** SEO'ya benzer ama her platformun algoritması farklı ve sürekli değişir; tek bir kural yok.
+
+## Sosyal medya türleri
+1. **Sosyal ağlar:** MySpace (her yere reklam koyup Facebook'a kaybetti; Facebook onun hatalarından ders aldı), Facebook. Beklenti: reklamlara **anlık tepki ve geri bildirim**, **marka farkındalığı**. İşletme sayfaları ve istatistikler (kaç kişi gördü, etkileşti) reklam verimliliğini ölçülebilir yaptı; Facebook Marketplace ile satış bile yapılabiliyor.
+2. **Blog ve mikroblog:** resmi web sitesi kurumsaldır ve az değişir; **blog** güncel duyurular, sürüm notları, uzun ve detaylı içerik içindir. **Mikroblog (Twitter/X):** detay verilmez; **kısa duyuru, basit etkileşim, müşteri fikirlerini ve gündemi takip** (detay için bloga link). Bot ve troll hesaplar içeriği bozdu (Twitter hesaplarının ~%50'sinin boş olduğunu kendisi kabul etti). **Bluesky** neredeyse aynı olduğu için insanları geçirmeyi başaramadı.
+3. **Görsel medya paylaşımı:** telefon kameraları gelişince (≈5 MP dönemi) fotoğraf paylaşımı başladı; Instagram filtrelerle doğdu, Facebook potansiyeli görüp satın aldı; trend fotoğraftan **videoya** kaydı. En baskın: **YouTube**. Instagram'ın büyümesi: Facebook'un eklediği **mesajlaşma, yeniden paylaşım** özellikleri (önce eksikti; üçüncü parti "InstaMessage" bu açığı kullandı) → mikroblog + görsel medyaya dönüştü. Tumblr, Pinterest, Snapchat popülerliğini kaybetti.
+4. **Profesyonel ağlar:** LinkedIn (en eski), ResearchGate, Academia, Kariyer.net — iş/ortak arama. LinkedIn de giderek klasik sosyal medyaya benziyor.
+5. **Görüş ve puanlama ağları:** Şikayetvar, TripAdvisor — deneyim paylaşımı.
+6. **Forumlar:** belirli konu/hobi topluluğu (oyun, şehir, otomobil — "Renault fan sayfası"); 2012'den sonra küçük forumlar çekildi. **Reddit** ayakta kaldı: spam ve sahte üyelik az, **arşiv** tutuyor (Wikipedia gibi bilgi kaynağına dönüştü), İngilizce ve küresel.
+
+# Ders 7 — Müşteri ilişkileri yönetimi (CRM) ve müşteriyi elde tutma
+*Kaynak: "Pazarlamasal 2" (2.1–2.3 birleşik) kaydı.*
+
+## İki kavram
+- **Müşteri ilişkileri yönetimi (CRM):** şirketin müşteriyle kurmak istediği **ömür boyu** iletişim. Satıştan sonra iletişim sürer (servis, şikâyet, tekrar satın alma, tavsiye). Örnekler: mezun portalı (üniversite mezunu "hâlâ müşteri" görür), hatırlatma mesajları, bankanın bildirimleri. Amaç: müşteri bizi **sevsin ve unutmasın** — tüketici ömür boyu alışveriş yapar.
+- CRM **proaktiftir:** bir şey olmadan (müşteri rakibe gitmeden, bizi unutmadan) önlem almak. *(Sınava son gün değil şimdiden hazırlanmak gibi.)*
+- **Müşteriyi elde tutma (customer retention):** müşterinin aklı başkasına kaymış, olumsuz düşünmeye başlamış (eksik gelen sipariş, kötü deneyim) → **ekstra iletişim**. **Reaktiftir:** olumsuzluk başlayınca harekete geçilir. İki kavram **aynı şey değildir**.
+
+## CRM'in temel kavramları
+1. **Kişiselleştirme:** müşteri kim, bizden ne bekliyor? Ona göre cevap.
+2. **Pazar bölümlendirme ve profil çıkarma:** herkese ulaşmak pahalıdır; iletişim hedef pazara göre kişiselleştirilir.
+3. **İçerik:** müşterinin ilgi duyduğu konularda içerik üretmek.
+4. **Araştırma ve analiz:** müşteriyi tahminle değil **veriyle** anlamak.
+
+## İyi bir CRM'in ilkeleri
+- Müşteriyle **arkadaş değiliz**; müşteri verdiği paranın **karşılığını aldığını hissediyorsa** olumlu iletişime açık olur (iPhone'u 8 yıl sorunsuz kullanan müşteri tekrar alır; iki derste biten 200 TL'lik kalemi bir daha almaz).
+1. **Sıklık:** söyleyecek, değer yaratacak bir şeyiniz yoksa **iletişime geçmeyin** (sürekli SMS atan belediye rahatsız eder).
+2. **Zamanlama:** herkese aynı saatte mesaj atılmaz; **tek formül yoktur**, kişinin kim olduğuna ve davranışına göre (uyanık, çalışmıyor, okuyabileceği saat) belirlenir.
+3. **Hassasiyet:** müşterinin durumunu bilmeden yanlış teklif (yakınını yeni kaybetmiş birine o hastaneden kampanya; boşanmış birine aile tatili) müşteriyi kaybettirir.
+4. **Alaka düzeyi:** müşterinin ilgisini çeken konularda teklif.
+5. **Değer:** yaratılan değer **rakiplerin teklifinden farklı** olmalı; herkes aynı indirimi verirse değeri kalmaz, müşteri kandırıldığını hissederse markadan uzaklaşır.
+
+## Nihai tüketici ve endüstriyel (B2B) pazar farkı
+| Boyut | Nihai tüketici | Endüstriyel (işletme) |
+|---|---|---|
+| Ölçek | Çok sayıda müşteri, küçük miktar | **Az sayıda müşteri, çok yüksek miktar** (kalemin süngerini 10 üreticiye binlerce adet) → farklı veri tabanı (10 kişi Excel'de, 7.000 kişi profesyonel veri tabanında) |
+| İletişim süresi | Kısa, **tek seferlik** (banka arar, kapatırsın) | **Uzun süreli**, ziyaret, yemek, özel teklif |
+| Etkileşim | Kim olduğu önemsiz, herhangi bir temsilciyle | **Bireyler ön plana çıkar:** iki profesyonel görüşür; hitap gücü, sempati, prezantabl olmak önemli |
+| İletişim amacı | Sorun çözmek ya da işlemi hatırlatmak | Satışları **otomatikleştirmek**, yıllık anlaşmalarla sürekli satış |
+
+## CRM kampanya türleri
+1. **Tek seferlik kampanya:** tepki hızla yükselip düşer; **CRM sayılmaz** (bir reklam yapan "CRM yaptım" diyemez).
+2. **Tekrarlayan kampanya:** her tekrarda ilk etki azalır (müşteri "nasılsa yine indirime girer" der).
+3. **İletişim stratejisi (gerçek CRM):** müşteriyi tanıyıp geçen yılki deneyimine göre kişiselleştirilmiş teklif (Bodrum'u seven müşteriye bu yıl benzer tadda Antalya oteli) → müşteri her yıl teklifinizi **beklemeye başlar**.
+
+## Çapraz satış ve üst satış
+- **Çapraz satış (cross-selling):** bir ürünün yanında **ilişkili/tamamlayıcı** ürün satmak (ayakkabıyla boya ve bakım ürünü, çikolatanın yanına kahve).
+- **Üst satış (up-selling):** müşteriyi **daha iyisine/üst pakete** yönlendirmek (uygulamada paket büyüdükçe "profiline kim baktı" gibi ek özellikler).
+- **Amazon** "bunu alan şunu da aldı" algoritmasıyla bu modeli kurdu (kurucusu dünyanın en zengin insanı oldu); bugün tüm e-ticaret siteleri kullanıyor, **algoritması iyi olan daha çok kazanıyor**.
+- **İşbirlikçi filtreleme:** sana benzeyen binlerce insanın davranışını karşılaştırarak senin bile bilmediğin ihtiyacı önceden tahmin eder (hamile olduğunu ailesi bilmeden kıza bebek ürünü reklamı gelmesi hikâyesi). "Konuşmalarımı dinliyor" sanılır; aslında senin gibi milyon insanı izliyor.
+
+# Ders 8 — Kullanıcı deneyimi (UX) ve UX araştırmaları
+*Kaynak: "Pazarlamasal 3" kaydı (sonu A/B testinde kesiliyor).*
+
+## Kullanıcı deneyimi
+- Uygulama ya da web sitesindeki görseller, düğmeler, tasarım, yüklenme gibi **teknik ve görsel** unsurların kolay/rahat ya da zor/karmaşık gelmesi. Kötü renkler, göz yoran ışık, bulunamayan düğmeler UX'i düşürür → kullanıcı başka siteye geçer. Hızlı arama (15 sn yerine 3 sn) UX'i iyileştirir. SEO'da da siteyi UX'e göre tasarlıyorduk.
+- **İki yüzü:** 1) **yaratıcılık ve görsel taraf** (ne gördüğü ve hissettiği: renk, tasarım, düğme yerleri) → **tasarımcı**; 2) **insan–bilgisayar arayüzü / işlevsellik** (işini hızlı halletmesi) → **kullanım kolaylığı uzmanı**.
+- Cihaz tasarımı da UX'tir: çok büyük telefon tek elle kullanılamaz; ekran boyutu cep ve çanta ölçülerine göre; iOS'un basitliği tercihleri etkiler.
+- **Neden 2011 sonrası önem kazandı?** Önce internete kişisel bilgisayardan giriliyordu (14–20 inç ekran, klavye-fare, ev/iş yeri). 2011'den sonra **mobil internet** yaygınlaştı: ekran 4–5 inçe düştü → tasarım **minimalleşti**, dokunmatik ekran (eskiden markadan markaya kalite farkı), ışıklandırma sorunları.
+- Mobilin her yerde ve her saatte kullanılması yeni ihtiyaçlar doğurdu: **karanlık mod** (gece parlak ekran rahatsız eder) tamamen UX için; iPhone'un aşırı parlak **HDR** videolarına tepki. İnsanların **nerede, ne zaman, nasıl** kullandığını bilmeliyiz (denizde kullanılıyorsa ıslak parmakta çalışan ekran).
+
+## Kullanıcı neden sitemize geliyor?
+- *McDonald's örneği:* yemek siparişi, fiyat karşılaştırma, kampanya, çocuk menüsü/oyuncak, franchise bilgisi, rakip analizi, şikâyet, helal sertifika, ödev, en yakın şube, kalori hesabı… Sınıfta siteye giren kimse sipariş vermemişti → **tahminlerine ve empatine güvenme**.
+- İnsanlara sormak da yetmez: insanlar ihtiyaçlarını bilir ama çözümü bilmez (*"Sorsaydım daha hızlı at isterlerdi"* sözü). Bu yüzden **araçlarla araştırma** yapılır.
+
+## Kullanıcı deneyimi araştırması yöntemleri
+1. **Isı haritası (heat map) yazılımları:** sitedeki tıklama, fare hareketi, bekleme süresi sıcaklık haritasına dönüştürülür (çok tıklanan yer kırmızı). Kullanılmayan alanlar kaldırılır, çok kullanılan alanlar büyütülür (ör. kimse "İletişim"e tıklamıyorsa taşınır; sosyal medya ikonlarında Facebook'a hiç gidilmiyorsa kaldırılıp Instagram/X öne çıkarılır).
+2. **Kullanılabilirlik testi:** gerçek kullanıcılara görevler verilir ("şu markadan şu bütçeyle şu ürünü satın al"), kamera ve yazılımla fare/klavye hareketleri kaydedilir; nerede takıldığı, kaç saniye kaybettiği ölçülür (hedef 60 sn iken 110 sn) ve kullanıcının **kendi beyanıyla** birlikte tasarım düzeltilir ("süper Mario parkuru" benzetmesi: çukurlar düzeltilir, kaydıraklar korunur). *Yemeksepeti* arayüzünü rakiplerine benzetince çok kullanıcı kaybetti.
+3. **Göz takibi (eye tracking):** gözbebeği hareketiyle bakılan yerler belirlenir (markette ürün seçimi deneyleri; dijitalde web sayfası buna göre yeniden tasarlanır; telefonlarda göz takibiyle kullanım arayüzü).
+4. **Split (A/B) test:** sitenin/uygulamanın farklı versiyonları (A, B, gerekirse C) aynı anda farklı kullanıcı gruplarına sunulup sonuçları karşılaştırılır. *(Kayıt burada kesiliyor.)*
+
+# Ders 9 — İçerik pazarlaması: iyi içerik ve dağıtım kanalları
+*Kaynak: "Pazarlamasal 4" kaydı.*
+
+## İçerik nedir?
+- Ürün, hizmet veya markanın son kullanıcıyla **ilişki ve iletişim kurmasını sağlayan her şey**: web yazıları, haberler, vaka çalışmaları, vloglar, videolar, resimler, e-kitaplar, uygulamalar…
+- **İyi içeriği hedef kitle belirler**, sen değil. Sana saçma gelen içeriğe binlerce kişi etkileşim veriyorsa o kitle için iyidir → kendinden çık, hedef kitleye bak.
+
+## İyi içeriğin özellikleri
+1. **Güvenilir (inandırıcı):** belge şart değil ama mantığa uymalı ("hangi dizi karakterisin" testi gerçek değil ama mantıklı geldiği için tüketilir). Güven kazanmanın 3 yolu:
+   - Hazırlayanın **alanında uzman** olduğunu göstermek (yazının altında yazar biyografisi; savaş sahnelerini yorumlayan tarihçi)
+   - **Referans** vermek ("Dünya Sağlık Örgütü'ne göre", "bilim insanlarının araştırmasına göre")
+   - Markanın **kendi alanında** içerik üretmesi (Coca-Cola çikolata ya da kahve üretse tutmaz; pazarlama hocası tıp içeriği üretse güvenilmez) — her alanda üretirsen uzmanlığın değer kaybeder
+2. **Paylaşılabilir:** paylaşılmayan içerik ölür; insanlara **nasıl paylaşacaklarını öğret** (swipe up, "beğen, abone ol, paylaş", "link in bio" — en ünlü sanatçılar bile kullanır).
+3. **Kullanışlı veya eğlenceli:** *kullanışlı* — işe yarayan, kaydedilen (hesaplayıcılar, dönüştürücüler, nasıl yapılır); *eğlenceli* — bireysel bir kavramdır, önemli olan **hedef pazarın** eğlenceli bulması (ortak zevke göre farklı arkadaşa farklı içerik gönderilir).
+4. **İlginç (dikkat çekici):** reklam gürültüsü içinde ilk **3–5 saniyede** dikkat çekmeli (videolar bir saniyede kaydırılıyor); kapak fotoğrafı dikkat çekici olmalı.
+5. **İlgili:** ürünü hedef pazarın **ilgi alanına** bağlamak ve harekete geçirmek (düz top yerine **Galatasaray topu**; güçlü bilgisayarı "iş bilgisayarı" değil **"oyun bilgisayarı"** olarak pazarlamak).
+6. **Farklı:** sıfırdan icat şart değil; iyi bir fikri geliştirip uyarlamak da farklılıktır (**Instagram**, Snapchat'in hikâye özelliğini geliştirip öne geçti). Rekabetin sıkı ve ürünlerin benzer olduğu sektörde eşsiz içerik öne çıkarır: **Arçelik'in robotu Çelik** (teknoloji vurgusu; oyuncak ve maketleri satıldı); sektör değişince Çelik'i **Çelik Naz** ile evlendirdiler → yeni evlenenler/çeyiz kitlesine yöneldi.
+7. **Markayla ilişkili:** içerik çok iyi olsa da hangi markaya ait olduğu hatırlanmıyorsa boştur (insanlar reklamı hatırlar ama markayı hatırlamaz). *Formula 1 pist içeriğini* **Ferrari** hazırlarsa markayla bütünleşir, aile arabası konumundaki **Toyota** hazırlarsa bütünleşmez.
+- Hangi özellik kullanılacağına **hedef pazar** karar verir (yaşlılar bilgi verici/kullanışlı, gençler eğlenceli içeriğe yönelir). Kişisel hesabın ve iş başvurusundaki profilin de bir içeriktir.
+
+## İçerik dağıtım kanalları
+1. **Sahip olunan kanallar (owned):** e-posta, sosyal medya hesapları, web sitesi, blog — kendi yönetiminde, **maliyetsiz**; ama büyük marka değilsen web siteni çok kişi ziyaret etmez.
+2. **Kazanılan kanallar (earned):** içerik iyi olduğu için insanlar ve başka siteler kendiliğinden paylaşır (haberin başka sitelerde yayınlanması, X'te yayılan bir flood) — içeriğin kalitesiyle kazanılır.
+3. **Ücretli kanallar (paid):** ajans, reklam, ünlülere paylaştırma, sponsorlu tweet.
+- **Sosyal medya üç kanal türünde de yer alır:** kendimiz yönetiriz (sahip olunan), sevenlerimiz yayar (kazanılan), parayla paylaştırırız (ücretli).
+
+*Not: "Pazarlamasal 5" kaydı ses kalitesi yüzünden metne çevrilemedi (yer yer yeni teknolojiler/sanal gerçeklik konusu seçiliyor); bu ders notlarda yok.*

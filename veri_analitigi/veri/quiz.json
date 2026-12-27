@@ -1,0 +1,14 @@
+[
+{"d":1,"q":"Mevsimsellik indeksi nasıl hesaplanır?","o":["Mevsim ortalaması / genel ortalama","Genel ortalama / mevsim ortalaması","Mevsim toplamı − genel toplam","Trend × 4"],"a":0,"w":"İndeks 1'den büyükse o mevsim ortalamanın üstündedir."},
+{"d":1,"q":"Trend değeri 200, ilgili çeyreğin mevsimsellik indeksi 1,2 ise talep tahmini kaçtır?","o":["166,667","240","201,2","220"],"a":1,"w":"Tahmin = trend × indeks = 200 × 1,2 = 240."},
+{"d":1,"q":"Ardışık iki filtre isteyen bir Excel sorusunda doğru yöntem hangisidir?","o":["Filtreli görünümde doğrudan hesap yapmak","İlk sonucu yeni sayfaya 'değerleri yapıştır' ile aktarıp ikinci filtreyi orada uygulamak","Veriyi silip baştan girmek","Yalnızca sıralama yapmak"],"a":1,"w":"Hocanın en sık gördüğü hata değer yapıştırmamak."},
+{"d":1,"q":"Minkowski uzaklığında p = 2 hangi uzaklıktır?","o":["Manhattan","Öklid","Chebyshev","Hamming"],"a":1,"w":"p = 1 Manhattan, p = 2 Öklid."},
+{"d":1,"q":"A = (2, 5, 1) ve B = (4, 1, 1) için Manhattan uzaklığı kaçtır?","o":["4,472","6","20","2"],"a":1,"w":"|2−4| + |5−1| + |1−1| = 2 + 4 + 0 = 6."},
+{"d":1,"q":"A = (0, 0) ve B = (6, 8) için Öklid uzaklığı kaçtır?","o":["14","10","48","100"],"a":1,"w":"√(36 + 64) = 10."},
+{"d":2,"q":"Orange'da kurulan modelin AUC değeri hangi widget'tan okunur?","o":["Predictions","Test & Score","Select Rows","Data Table"],"a":1,"w":"Predictions tahmin verisini etiketlemek içindir."},
+{"d":2,"q":"AUC değeri için hangisi doğrudur?","o":["0,5 mükemmel modeldir","1'e yaklaştıkça model daha iyi ayırır","Negatif değer alabilir ve iyidir","Kümeleme kalitesini ölçer"],"a":1,"w":"0,5 rastgele tahmin düzeyidir."},
+{"d":2,"q":"Her öğrenciye düşen farklı veri aralığını (ör. ID 44–54) seçmek için önerilen Orange widget'ı hangisidir?","o":["Select Rows","Test & Score","k-Means","Distances"],"a":0,"w":"Hem model testinde hem tahminde önce Select Rows yapılır."},
+{"d":2,"q":"k = 3 için siluet 0,6; k = 4 için 0,7; k = 5 için 0,3 ise kaç küme seçilir?","o":["3","4","5","Hepsi eşit"],"a":1,"w":"En yüksek siluet skorunu veren k seçilir."},
+{"d":2,"q":"Siluet skoru hangi aralıkta değer alır?","o":["0 ile 100","−1 ile 1","0 ile ∞","1 ile 10"],"a":1,"w":"1'e yaklaştıkça kümeler iyi ayrışır."},
+{"d":2,"q":"Eğitim verisindeki etiketlere göre yeni verinin sınıflarını tahmin etmek için hangi widget kullanılır?","o":["Predictions","Test & Score","Silhouette Plot","File"],"a":0,"w":"Hem eğitim hem tahmin verisi verilir."}
+]

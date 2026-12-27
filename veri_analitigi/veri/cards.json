@@ -1,0 +1,15 @@
+[
+{"d":1,"t":"Sınav","f":"Sınavın yapısı (soru sayısı, süre, vize payı)?","b":"9 soru, 1 saat 15 dakika; vize konularından 3 soru (aykırı değer, alan hesaplama, mevsimsel talep). Bazı sorular alt sorular içerir."},
+{"d":1,"t":"Mevsimsellik","f":"Mevsimsellik indeksi nasıl hesaplanır?","b":"İlgili mevsimin (çeyreğin) ortalaması / tüm verinin genel ortalaması."},
+{"d":1,"t":"Mevsimsellik","f":"Mevsimsel talep tahmini adımları?","b":"1) Mevsimsellik indekslerini hesapla. 2) Doğrusal regresyonla (ŷ = a + b·t) ilgili dönemin trend değerini bul. 3) Trend değerini o mevsimin indeksiyle çarp."},
+{"d":1,"t":"Excel","f":"Ardışık filtreleme sorularında doğru yöntem nedir?","b":"İlk filtrenin sonucunu yeni sayfaya 'değerleri yapıştır' ile aktar; ikinci filtreyi de boş yeni bir sayfaya değer olarak aktarıp oradan devam et."},
+{"d":1,"t":"Excel","f":"Filtreleme sorularındaki en sık hata nedir?","b":"Filtrelenmiş görünümdeyken aktarmadan işlem yapmak ya da 'değerleri yapıştır' yerine normal yapıştırmak (gizli satırlar/formüller de gelir)."},
+{"d":1,"t":"Uzaklık","f":"Minkowski uzaklığı formülü?","b":"d(A, B) = (Σ |aᵢ − bᵢ|ᵖ)^(1/p). p = 1 Manhattan, p = 2 Öklid uzaklığı."},
+{"d":1,"t":"Uzaklık","f":"A = (1, 4), B = (4, 8) için Manhattan ve Öklid uzaklığı?","b":"Farklar 3 ve 4. Manhattan = 3 + 4 = 7. Öklid = √(9 + 16) = 5."},
+{"d":2,"t":"Orange","f":"Orange'da model testi ve tahmin için hangi widget'lar kullanılır?","b":"Test & Score (model testi, AUC değeri) ve Predictions (eğitim verisine göre tahmin verisinin etiketlenmesi)."},
+{"d":2,"t":"Orange","f":"AUC nedir, nasıl yorumlanır?","b":"ROC eğrisinin altında kalan alan. 1'e yaklaştıkça model sınıfları daha iyi ayırır; 0,5 rastgele tahmin düzeyidir."},
+{"d":2,"t":"Orange","f":"Select Rows widget'ı sınavda neden gerekir?","b":"Her öğrenciye farklı veri düşer (ID 44–54 arası, şundan büyük olanlar, grup D…); önce kendi satırlarını seçmek gerekir. Excel'de temizlemek yerine önerilir."},
+{"d":2,"t":"Kümeleme","f":"k-means'te en uygun küme sayısı nasıl seçilir?","b":"Farklı k değerleri için siluet skorları karşılaştırılır; en yüksek siluet skorunu veren k seçilir."},
+{"d":2,"t":"Kümeleme","f":"Siluet skoru hangi aralıktadır, neyi gösterir?","b":"−1 ile 1 arası; 1'e yaklaştıkça gözlemler kendi kümelerine iyi oturmuş ve kümeler iyi ayrışmıştır."},
+{"d":2,"t":"Kümeleme","f":"Kümeleme sorularında hangi tür sorular gelir?","b":"En uygun k için siluet skoru; bir gözlemin hangi kümenin elemanı olduğu; belirli bir ülkeyle aynı kümede olan diğer gözlemler."}
+]

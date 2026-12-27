@@ -1,0 +1,13 @@
+﻿Sınavın yapısı (soru sayısı, süre, vize payı)?;"9 soru, 1 saat 15 dakika; vize konularından 3 soru (aykırı değer, alan hesaplama, mevsimsel talep). Bazı sorular alt sorular içerir.";Veri Konu1 Sınav
+Mevsimsellik indeksi nasıl hesaplanır?;İlgili mevsimin (çeyreğin) ortalaması / tüm verinin genel ortalaması.;Veri Konu1 Mevsimsellik
+Mevsimsel talep tahmini adımları?;1) Mevsimsellik indekslerini hesapla. 2) Doğrusal regresyonla (ŷ = a + b·t) ilgili dönemin trend değerini bul. 3) Trend değerini o mevsimin indeksiyle çarp.;Veri Konu1 Mevsimsellik
+Ardışık filtreleme sorularında doğru yöntem nedir?;"İlk filtrenin sonucunu yeni sayfaya 'değerleri yapıştır' ile aktar; ikinci filtreyi de boş yeni bir sayfaya değer olarak aktarıp oradan devam et.";Veri Konu1 Excel
+Filtreleme sorularındaki en sık hata nedir?;Filtrelenmiş görünümdeyken aktarmadan işlem yapmak ya da 'değerleri yapıştır' yerine normal yapıştırmak (gizli satırlar/formüller de gelir).;Veri Konu1 Excel
+Minkowski uzaklığı formülü?;d(A, B) = (Σ |aᵢ − bᵢ|ᵖ)^(1/p). p = 1 Manhattan, p = 2 Öklid uzaklığı.;Veri Konu1 Uzaklık
+A = (1, 4), B = (4, 8) için Manhattan ve Öklid uzaklığı?;Farklar 3 ve 4. Manhattan = 3 + 4 = 7. Öklid = √(9 + 16) = 5.;Veri Konu1 Uzaklık
+Orange'da model testi ve tahmin için hangi widget'lar kullanılır?;Test & Score (model testi, AUC değeri) ve Predictions (eğitim verisine göre tahmin verisinin etiketlenmesi).;Veri Konu2 Orange
+AUC nedir, nasıl yorumlanır?;"ROC eğrisinin altında kalan alan. 1'e yaklaştıkça model sınıfları daha iyi ayırır; 0,5 rastgele tahmin düzeyidir.";Veri Konu2 Orange
+Select Rows widget'ı sınavda neden gerekir?;"Her öğrenciye farklı veri düşer (ID 44–54 arası, şundan büyük olanlar, grup D…); önce kendi satırlarını seçmek gerekir. Excel'de temizlemek yerine önerilir.";Veri Konu2 Orange
+k-means'te en uygun küme sayısı nasıl seçilir?;"Farklı k değerleri için siluet skorları karşılaştırılır; en yüksek siluet skorunu veren k seçilir.";Veri Konu2 Kümeleme
+Siluet skoru hangi aralıktadır, neyi gösterir?;"−1 ile 1 arası; 1'e yaklaştıkça gözlemler kendi kümelerine iyi oturmuş ve kümeler iyi ayrışmıştır.";Veri Konu2 Kümeleme
+Kümeleme sorularında hangi tür sorular gelir?;"En uygun k için siluet skoru; bir gözlemin hangi kümenin elemanı olduğu; belirli bir ülkeyle aynı kümede olan diğer gözlemler.";Veri Konu2 Kümeleme

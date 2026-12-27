@@ -1,15 +1,16 @@
-# Çalışma Sistemi (6 ders)
+# Çalışma Sistemi (7 ders)
 
 `index.html` dosyasını aç, dersi seç. Her ders kendi klasöründe ve internet gerekmez.
 
 | Ders | Klasör | Kaynak | İçerik | Alıştırma üreticisi |
 |---|---|---|---|---|
-| Pazarlama | `pazarlama/` | Ders kayıtları (1–5) | 5 ders · 100 kart · 60 soru | ücretli arama: TBM/bütçe, tıklama oranı, uzun kuyruk, eşleşme tipleri, negatif kelime |
+| Pazarlama | `pazarlama/` | Ders kayıtları (1–9) | 9 ders · 139 kart · 98 soru | ücretli arama: TBM/bütçe, tıklama oranı, uzun kuyruk, eşleşme tipleri, negatif kelime |
 | İstatistik | `istatistik/` | Kayıtlar (değişkenlik dersi dahil) + 2026 el notları + 2025 notları + Futbol veri seti | 7 konu · 98 kart · 80 soru | frekans, ortalama/medyan/mod, ağırlıklı ortalama, ranj/OMS/varyans/s.sapma, z skoru, görgül kural |
 | Örgütsel Davranış | `orgutsel/` | Ders kayıtları (1–3) | 3 ders · 56 kart · 38 soru | — |
 | Stratejik Yönetim | `stratejik/` | Kayıtlar + Bölüm 1–4 slaytları | 8 konu · 117 kart · 98 soru | pazar gelişim hızı, GSYİH/GSMH, varlık/yetenek sınıflama, değer zinciri sınıflama |
 | Veri Yapıları | `veri_yapilari/` | Ders PDF'leri | 5 konu · 51 kart · 37 soru | **AVL döndürme (etkileşimli)**, ağaç dolaşma, BST, ağaç terimleri, infix→postfix/prefix, postfix hesaplama, yığın/kuyruk |
 | E-Ticaret | `e-ticaret/` | Slayt fotoğrafları (106 + 115 adet) | 5 hafta (2–6) · 109 kart · 81 soru | dönüşüm oranı, AOV, CAC, sepet terk, iade ve zamanında teslimat oranı; faaliyet sınıflandırma (e-işletmecilik / e-ticaret / e-perakendecilik) |
+| Veri Analitiği (Excel · Orange) | `veri_analitigi/` | "Excel konular" kaydı (sınav anlatımı) | 2 konu · 13 kart · 12 soru | mevsimsel talep tahmini, Minkowski uzaklığı, siluet skoruyla küme sayısı |
 
 Her ders klasöründe: `index.html` (plan, notlar, aralıklı tekrar kartları, test, alıştırma, ilerleme), `anki-kartlar.csv` (Anki'ye `;` ayraçlı, UTF-8 aktar) ve `veri/` (düzenlenebilir kaynak).
 
@@ -38,6 +39,8 @@ Her ders için `index.html` ve CSV'yi yeniden üretir, ana sayfayı günceller. 
 - Bazı kayıtlar konunun ortasından başlıyor (Pazarlama 1, Örgütsel 2); eksik girişler notlarda yok.
 - İstatistik Konu 6 (değişkenlik) artık bu yılın ders kaydıyla destekli; Konu 7 (normal dağılım, z skoru) hâlâ geçen yılın notlarından, önden çalışma niteliğinde.
 - Örgütsel: normlar dersinin kaydı yok (Ders 3 oradan devam ediyor). Stratejik: vize kapsamı hocaya göre konu slaytının 30. sayfasına kadar; kahve zinciri vakasındaki bakım-onarım sorusunun cevabı kayıtta net duyulmuyor.
+- Pazarlama: "Pazarlamasal 5" kaydı ses kalitesi yüzünden metne çevrilemediği için o ders notlarda yok.
+- Veri Analitiği: dersin adı kayıtta geçmiyor; sayfa yalnızca hocanın sınav konuları anlatımına dayanıyor.
 - Veri Yapıları: stack slaytının son sayfasında prefix/postfix yer değiştirmiş; notlarda düzeltildi.
 - E-Ticaret: fotoğraflarda bazı bölümler eksik (Hafta 3'te 6–9, Earl'ün 6 aşamalı modeli); notlarda işaretli.
 - Eski `Pazarlama-Calisma-Sistemi/` klasörü bu yapıyla değiştirildi (içeriği `pazarlama/` içinde). İlerleme kayıtları ayrı olduğundan yalnızca birini kullan.
