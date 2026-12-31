@@ -442,3 +442,471 @@ Takım kurmadan önce üç soru sorulur:
 1. İş birden fazla kişiyle daha iyi yapılır mı? (işin karmaşıklığı, farklı bakış açısı ihtiyacı)
 2. İş, bireysel hedeflerin toplamından fazla bir **ortak amaç** ve hedefler dizisi oluşturuyor mu?
 3. Grup üyeleri **birbirine bağımlı** mı?
+
+---
+
+# Ders 7 — Motivasyon (Güdüleme)
+
+*Kaynak: slayt (kayıt yok).*
+
+## Motivasyon nedir?
+
+**Motivasyon:** Bir hedefe ulaşmak için gösterilen gayretin **yoğunluğu, istikameti (yönü) ve kararlılığı**. Kişinin belli bir amacı gerçekleştirmek için **kendi isteğiyle** davranmasıdır.
+
+- **Yoğunluk:** ne kadar çok çabalıyor?
+- **İstikamet:** çabası doğru hedefe mi yöneliyor?
+- **Kararlılık:** ne kadar süre devam ediyor?
+
+**Süreç:** Gereksinim → Uyarılma → Davranış → Doyum noktası
+
+Slayttaki örnekler: Henry Ford 5 kez iflas etti, Edison 2000 deney yaptı, Stephen King 30 ret aldı, Lincoln art arda seçim kaybedip 52 yaşında başkan oldu. Ders kitabını okumayan çocuk Saftirik Greg'i hemen bitirir: çocuk aynı, **motivasyon farklı**.
+
+Teoriler ikiye ayrılır:
+
+| Geleneksel | Modern |
+|---|---|
+| Maslow, McGregor (X-Y), Herzberg, Alderfer (ERG), McClelland | Öz kararlılık, hedef belirleme, öz yetkinlik, pekiştirme, eşitlik, beklenti |
+
+## Maslow — İhtiyaçlar hiyerarşisi
+
+| Basamak | İçinde ne var? |
+|---|---|
+| 1. **Fizyolojik** | Açlık, susuzluk, uyku, cinsellik |
+| 2. **Güvenlik** | Fizyolojik ve duygusal zararlardan korunma |
+| 3. **Sosyal** | Arkadaşlık, bağlanma, kabul edilme |
+| 4. **Saygınlık** | İçsel: öz saygı, özerklik, başarı · Dışsal: statü, tanınma, dikkat |
+| 5. **Kendini gerçekleştirme** | Gelişme, potansiyelini kullanma |
+
+## McGregor — X ve Y teorisi
+
+Yöneticinin çalışana **nasıl baktığını** anlatır.
+
+| X (olumsuz bakış) | Y (olumlu bakış) |
+|---|---|
+| Çalışmayı sevmez, kaytarır | İşi oyun ya da dinlenme gibi doğal görür |
+| Denetlenmeli, zorlanmalı, cezayla tehdit edilmeli | Amacı benimserse kendini yönetir ve kontrol eder |
+| Sorumluluktan kaçar, emir bekler | Sorumluluk üstlenmeyi, hatta aramayı öğrenir |
+| Güvenliği her şeyin üstünde tutar, hırssızdır | Yaratıcılık herkeste vardır, yalnız yöneticide değil |
+
+## Herzberg — Çift faktör teorisi
+
+| Hijyen faktörleri | Motive edici faktörler |
+|---|---|
+| Ücret, denetim kalitesi, şirket politikası, çalışma koşulları, ilişkiler, iş güvenliği | Terfi, kişisel gelişim, tanınma, sorumluluk, başarı |
+| **Yoksa** tatminsizlik olur | **Varsa** tatmin olur |
+| Varsa tatminsizlik kalkar **ama tatmin oluşmaz** | Yoksa "tatmin yok" durumu olur |
+
+En kritik nokta: Tatminin karşıtı tatminsizlik değil, **"tatmin yok"**tur. Tatminsizliğin karşıtı da "tatminsizlik yok"tur. Yani sadece maaşı artırmak tek başına motive etmez.
+
+## Alderfer — ERG teorisi
+
+Üç ihtiyaç: **Varolma, İlişki, Gelişim**. Bireyi tatmin edilmemiş ihtiyaçlar motive eder.
+
+**Geri dönüş:** Üstteki ihtiyaç karşılanmazsa kişi alttakine daha çok yönelir. Gelişim tatmin edilmezse **ilişki** ihtiyacı, ilişki tatmin edilmezse **varolma** ihtiyacı artar.
+
+## McClelland — Üç ihtiyaç teorisi
+
+- **Başarı (nAch):** Standartlara ulaşma, başarma arzusu.
+- **Güç (nPow):** Başkalarını etkileyip belli yönde davranmalarını sağlama.
+- **İlişki / bağlanma (nAff):** Yakın ve samimi ilişkiler kurma.
+
+Slayttaki top atma sorusu:
+
+| Hedef | Zorluk | Ödül |
+|---|---|---|
+| a | Kol boyu, herkes vurur | 10 TL |
+| b | %80'i vurur | 20 TL |
+| c | %50'si vurur | 40 TL |
+| d | Çok az kişi vurur | 160 TL |
+| e | Neredeyse imkânsız | 320 TL |
+
+Not: Slaytta cevap yazmıyor. Teorinin bilinen yorumuna göre başarı ihtiyacı yüksek olan kişi **orta zorluğu (c)** seçer; çok kolayda başarı hissi yoktur, çok zorda sonuç şansa kalır.
+
+## Öz kararlılık teorisi
+
+İnsanlar davranışları üzerinde **kontrol sahibi olduklarını** hissetmek ister. Severek yapılan iş mecburiyete dönüşürse motivasyon düşer.
+
+**Maya örneği:** Gönüllü olarak haftada 15 saat severek çalışıyordu. Saati 55 TL'ye tam zamanlı işe alınınca aynı keyfi alamadı.
+
+- **Bilişsel değerlendirme teorisi:** Dışsal ödüller, işe duyulan **içsel ilgiyi azaltır**.
+- Motivasyon için üç şey gerekir: **özerklik, yetkinlik, pozitif ilişki**.
+- **Öz uyum:** Hedefe ulaşma nedeninin kişinin ilgi alanı ve temel değerleriyle örtüşmesi. Daha çok tatmin, daha iyi performans getirir.
+
+## Hedef belirleme teorisi
+
+"Elinden gelenin en iyisini yap" yerine "**Mezuniyet notun 3,5 ve üzeri olsun**" demek daha çok motive eder.
+
+1. **Belirli hedef** performansı artırır, içsel uyaran gibi çalışır.
+2. **Zorlu hedef** dikkati, enerjiyi, denemeyi ve yeni strateji aramayı artırır.
+3. **Geri bildirim** performansı yükseltir. Kişinin **kendi oluşturduğu** geri bildirim daha güçlüdür.
+
+## Öz yetkinlik teorisi
+
+**Öz yetkinlik:** Kişinin bir görevi yapabileceğine olan **inancı**. Sosyal bilişsel ya da sosyal öğrenme teorisi de denir.
+
+- Yüksekse olumsuz geri bildirimde **daha çok** çabalar.
+- Düşükse çabası azalır, bırakır.
+
+**Artıran dört faktör:**
+1. Geçmiş tecrübeler
+2. Rol modellerin başarıları
+3. Sözel teşvik (Pygmalion ve Galatea etkisi)
+4. Fizyolojik durum
+
+Hedef belirlemeyle birlikte çalışır: Yönetici zor ve özel hedef koyar → kişi kendine güvenir → kendisi daha yüksek hedef koyar → performans artar.
+
+## Pekiştirme teorisi
+
+Davranışı kontrol eden şey **sonuçlarıdır**. Kişinin iç dünyasıyla ilgilenmez.
+
+- **Edimsel koşullanma:** İstenileni elde etmek ya da istenmeyenden kaçmak için davranmak.
+- **Olumlu pekiştirici:** Arzu edilen bir şey gelir, davranış güçlenir.
+- **Olumsuz pekiştirici:** Kötü bir durumdan **kaçınıldığı için** davranış güçlenir.
+
+Dikkat: Olumsuz pekiştirme ceza değildir. İkisi de davranışı **güçlendirir**.
+
+**Örnek:** Patron "mesaiye kal, değerlendirmende dikkate alacağım" der ama sözünü tutmaz. Çalışan bir dahaki sefere kalmaz.
+
+## Eşitlik teorisi / örgütsel adalet
+
+Kişi kendi **girdisini** (emek) ve **çıktısını** (maaş, terfi) başkasıyla karşılaştırır. Eşitsizlik görürse gidermeye çalışır.
+
+**Dört karşılaştırma:** kendi–işletme içi, kendi–işletme dışı, başkası–işletme içi, başkası–işletme dışı.
+
+**Eşitsizlikte altı seçenek:**
+1. Girdiyi değiştirir (daha az çalışır)
+2. Çıktıyı değiştirir
+3. Kendisiyle ilgili algısını çarpıtır
+4. Diğeriyle ilgili algısını çarpıtır ("Deniz'in işi benimki kadar cazip değil")
+5. Karşılaştırdığı kişiyi değiştirir
+6. Alanı terk eder (işten ayrılır)
+
+## Beklenti teorisi
+
+| İlişki | Kişinin sorduğu soru |
+|---|---|
+| 1. Gayret → performans | Çok çalışırsam fark edilir mi? |
+| 2. Performans → ödül | İyi değerlendirilirsem ödül gelir mi? |
+| 3. Ödül → kişisel hedef | Gelen ödül benim için çekici mi? |
+
+Not: Üç bağdan biri koparsa motivasyon düşer.
+
+---
+
+# Ders 8 — Liderlik
+
+*Kaynak: slayt (kayıt yok).*
+
+## Liderlik nedir?
+
+**Liderlik:** Amaçların ya da vizyonun başarılması yönünde **grubu etkileyebilme yeteneği**.
+
+- Atatürk: "Lider dediğin önde yürüyen değil **yol gösteren** olmalıdır."
+- Sokrates: Liderin en önemli niteliği **erdemdir**, yani iyiyi kötüden ayırabilmek.
+
+**İqbal Masih örneği (Pakistan):** 4 yaşında ailesinin borcu için halı tüccarına verildi, haftada 7 gün 14 saat çalıştı. Kurtulduktan sonra çocuk işçilere "Korkmayın, sizler özgürsünüz" diyerek önderlik etti. 1995'te 12 yaşında öldürüldü. Verdiği ders: Liderlik için makam ya da yaş gerekmez.
+
+## Yönetici ve lider farkı
+
+| Yönetici | Lider |
+|---|---|
+| Düzeni sürdürür | Yenilik ve değişim getirir |
+| Sistem ve yapı merkezli | Birey merkezli |
+| Kontrol eder | Güven verir |
+| Kısa vadeli bakar | Uzun vadeli bakar |
+| "Nasıl, ne zaman" sorar | "Ne, niçin" sorar |
+| Mevcut durumu kabul eder | Mevcut durumu sorgular |
+| Yetkisini kullanır | Etkisini kullanır |
+| Çok çalışmayı yüceltir | Akıllı çalışmanın peşindedir |
+| **İşi doğru yapar** | **Doğru işi yapar** |
+
+## Teorilere genel bakış
+
+| Teori | Ana fikir |
+|---|---|
+| **Özellikler** | Lider belli özelliklere sahiptir → doğru kişiyi **seç** |
+| **Davranışçı** | Liderlik öğrenilir → kişiyi **eğit** |
+| **Durumsal** | Doğru tarz **duruma** göre değişir |
+| **Lider-üye etkileşimi** | Lider herkese aynı davranmaz: iç grup, dış grup |
+| **Karizmatik** | İzleyenler lidere olağanüstü güç atfeder |
+| **Dönüştürücü** | Kişisel amaçlarla örgüt amaçlarını birleştirir |
+| **Otantik** | Kendini bilir, değerlerine göre davranır, güven yaratır |
+
+## Özellikler teorisi
+
+Liderleri fiziksel, sosyal ve kişisel özellikler ile yetenekler ayırır: dışadönüklük, disiplin, sadakat, yaratıcılık, esneklik, duygusal zekâ.
+
+## Davranışçı teoriler
+
+| Araştırma | İşe dönük boyut | İnsana dönük boyut |
+|---|---|---|
+| **Ohio State** | **Yapıyı harekete geçirme:** rolleri tanımlar, görev verir, standart bekler | **Anlayış:** karşılıklı güven, dostluk, fikir ve hislere önem |
+| **Michigan** | **Üretim odaklı:** işin tekniği, içeriği ve başarılması | **Çalışan odaklı:** kişisel ihtiyaçlar, kişiler arası ilişkiler |
+
+## Durumsal teori — Fiedler
+
+Liderin temel tarzı ya **iş odaklı** ya **ilişki odaklıdır**. Hangisinin iyi olduğunu üç koşul belirler:
+
+1. **Lider-üye ilişkileri:** güven ve saygı var mı?
+2. **İş yapısı:** görevler ne kadar belirli?
+3. **Makam yetkisi:** işe alma, çıkarma, terfi, maaş gücü var mı?
+
+| Liderin kontrolü | Başarılı olan tarz |
+|---|---|
+| **Yüksek** (üçü de iyi) | İş odaklı |
+| **Orta** | **İlişki odaklı** |
+| **Düşük** (üçü de kötü) | İş odaklı |
+
+Akılda tut: uçlarda **iş**, ortada **ilişki**.
+
+## Lider-üye etkileşimi teorisi
+
+Lider bazı üyelerle daha yakın ilişki kurar ve bu ayrım zamanla pek değişmez.
+
+- **İç grup:** ödüllendirme, güven, yüksek etkileşim
+- **Dış grup:** cezalandırma, resmî ilişki
+
+## Karizmatik liderlik
+
+**Karizma:** Doğaüstü ya da istisnai görülen güç. Dayanağı gelenek ya da yasal yetki değil, **olağanüstü yetenektir**.
+
+**Weber'in beş bileşeni:**
+1. Sıra dışı yetenekli bir kişi
+2. Sosyal bir kriz
+3. Krize radikal çözüm getirebilme
+4. İzleyenlerin bu gücü kabul etmesi
+5. Sürekli başarı
+
+**Astlarını nasıl etkiler?** Etkileyici bir vizyon sunar → vizyonu yazılı ifadeye dönüştürür → destek ve dayanışma ortamı kurar → duygulara hitap eder.
+
+**Ne zaman ortaya çıkar?** Kriz, stres ve belirsizlikte: politika, din, savaş, yeni kurulan işyeri.
+
+**Görünmeyen yüzü:** Bağımlılık yaratır, putlaştırılır, kendi çıkarını öne koyabilir. Örnek: Enron, Worldcom.
+
+## Dönüştürücü liderlik
+
+Astların kişisel amaçlarıyla örgüt amaçlarını birleştirir, beklentinin ötesinde çaba ortaya çıkarır.
+
+**Dört boyutu:** ideal etki, içsel motivasyon, entelektüel teşvik, kişisel ilgi.
+
+| Karizmatik | Dönüştürücü |
+|---|---|
+| Kendi görüşünün benimsenmesini ister | Görüşlerin **sorgulanmasını** öğretir, kendi görüşü dâhil |
+| Daha ileri gidilmesini istemez | Astların gelişmesini ister |
+
+## Otantik liderlik
+
+Kim olduğunu ve neye inandığını bilir, değerlerine göre açıkça davranır. Temeli **etik**, temel sonucu **güvendir**.
+
+**Güvenin üç ögesi:** dürüstlük, yardımseverlik, beceri.
+
+---
+
+# Ders 9 — Çatışma
+
+*Kaynak: slayt (kayıt yok).*
+
+## Çatışma nedir?
+
+**Çatışma:** Taraflardan birinin, değer verdiği bir şeyi diğerinin olumsuz etkilediğini ya da etkilemek üzere olduğunu **algılamasıyla başlayan süreç**.
+
+Anahtar kelime **algı**: Kimse farkında değilse çatışma yoktur. John Dewey: "Çatışma düşüncenin at sineğidir" (düşünmeye zorlar).
+
+## Çatışmaya üç bakış
+
+| Bakış | Ne der? |
+|---|---|
+| **Geleneksel** | Bütün çatışmalar kötüdür, **kaçınılmalı** |
+| **Etkileşimci** | Belli düzeyde çatışma yararlıdır, **teşvik edilmeli** |
+| **Çözümleme odaklı** | Teşvik zaman ve duygu kaybettirir; asıl iş **iyi yönetip çözmek** |
+
+- **İşlevsel çatışma:** yapıcıdır, grubun performansını artırır.
+- **İşlevsel olmayan çatışma:** yıkıcıdır, performansı düşürür.
+
+## Çatışma türleri
+
+| Tür | Konusu | Ne zaman yararlı? |
+|---|---|---|
+| **Görev** | İşin içeriği ve amacı (ne yapılacak?) | **Orta** düzeyde |
+| **Süreç** | İşin nasıl yapılacağı | **Düşük** düzeyde |
+| **İlişki** | Kişiler arası | **Hiçbir zaman** |
+
+## Çatışma süreci: beş aşama
+
+1. **Olası karşıtlık:** Çatışmaya zemin hazırlayan koşullar.
+2. **Algı ve kişiselleştirme:** Çatışma fark edilir ve tanımlanır.
+3. **Niyetler:** Nasıl davranılacağına karar verilir.
+4. **Davranış:** Çatışma görünür hale gelir.
+5. **Çıktılar:** Grup performansı yükselir ya da düşer.
+
+**1. aşamanın kaynakları:**
+
+| Kaynak | Örnek |
+|---|---|
+| **İletişim** | Yanlış anlama, teknik dil, kanal kirliliği |
+| **Yapı** | Büyüklük, uzmanlaşma, liderlik tarzı, ödül sistemi, bağımlılık |
+| **Kişisel değişkenler** | Kişilik, duygular, değerler |
+
+**2. aşamada iki kavram:**
+- **Algılanan çatışma:** Farkındadır ama kişiselleştirmemiş olabilir.
+- **Hissedilen çatışma:** Duygular karışmıştır; gerginlik, düş kırıklığı, düşmanlık vardır.
+
+**4. aşamada yoğunluk (düşükten yükseğe):** aynı fikirde olmama → açıkça sorma, meydan okuma → sözlü atak → tehdit ve ültimatom → fiziksel atak → karşı tarafı yok etmeye yönelik açık çaba.
+
+## Beş niyet
+
+İki eksen var: **iddialı olma** (kendi isteğini karşılama) ve **dayanışma** (karşı tarafınkini karşılama).
+
+| Niyet | İddialı mı? | Dayanışma var mı? | Kısaca |
+|---|---|---|---|
+| **Rekabetçi** | Evet | Hayır | Ben kazanayım |
+| **İşbirliği** | Evet | Evet | İkimiz de kazanalım |
+| **Kaçınma** | Hayır | Hayır | Görmezden gelme |
+| **Uyumlu olma** | Hayır | Evet | Taviz verme |
+| **Uzlaşma** | Orta | Orta | İkimiz de bir şeyden vazgeçelim |
+
+**İşbirliği ile uzlaşma karışır:** İşbirliğinde iki taraf da tam tatmin olur, uzlaşmada hiçbiri **tam** tatmin olmaz.
+
+## Çıktılar
+
+- **İşlevsel:** Karar kalitesi, yaratıcılık ve merak artar, sorunlar açıkça konuşulur, değişim kolaylaşır. Çatışma **grup düşüncesinin panzehiridir**.
+- **İşlev bozucu:** Hoşnutsuzluk, bağların çözülmesi, grubun durması, hatta varlığının tehlikeye girmesi.
+
+## Çatışmayı yönetme
+
+**Çözmek için:** problem çözme, üst düzey (ortak) amaçlar, kaynakları genişletme, kaçınma, yumuşatma, uzlaşma, otoriter emir, insan değişkenini değiştirme, yapısal değişkenleri değiştirme.
+
+**Teşvik etmek için:** iletişim, dışarıdan birilerini gruba katma, örgütü yeniden yapılandırma, **şeytanın avukatını** görevlendirme.
+
+---
+
+# Ders 10 — Örgüt Kültürü
+
+*Kaynak: slayt (kayıt yok).*
+
+## Örgüt kültürü nedir?
+
+**Örgüt kültürü:** Bir örgütü diğerlerinden ayıran, üyelerin paylaştığı **anlam (değer) sistemi**.
+
+**Ne işe yarar?**
+- Örgütü diğerlerinden ayırır.
+- Üyelere kimlik duygusu verir.
+- Kişisel çıkarın ötesinde bağlılık sağlar.
+- Sosyal sistemi istikrarlı kılar.
+- Davranışlara yol gösteren bir **kontrol mekanizmasıdır**.
+
+## Yedi temel nitelik
+
+1. Yenilik ve risk alma
+2. Ayrıntıya dikkat
+3. Sonuca odaklılık
+4. İnsana odaklılık
+5. Takım odaklılık
+6. Saldırganlık
+7. İstikrar
+
+## Baskın kültür, alt kültür, iklim
+
+- **Baskın kültür:** Çoğunluğun paylaştığı öz değerler.
+- **Alt kültür:** Bölüm ya da coğrafi ayrımla oluşan **mini kültürler**.
+- **Örgüt iklimi:** Üyelerin örgüt ve iş çevresi hakkındaki **paylaşılan algıları**. Kültür iklimi yaratır.
+
+## Güçlü ve zayıf kültür
+
+| Güçlü | Zayıf |
+|---|---|
+| Değerlere sıkı bağlılık | Değerlerde uzlaşma yok |
+| Amacı bilir, onun için çalışır | Amaçla gevşek bağ |
+| Neyi nasıl yapacağını bilir | Beklenen tepkiyi göstermez |
+| Yüksek performans | Düşük performans |
+
+## Kültür nasıl başlar?
+
+Kaynağı **kuruculardır**:
+1. Kendileri gibi düşünenleri işe alırlar.
+2. Fikirlerini aktarır, çalışanları sosyalleştirirler.
+3. Kendi davranışlarıyla inanç ve değerlerin içselleştirilmesini sağlarlar.
+
+## Kültür nasıl yaşar?
+
+- **Seçim:** Bilgisi, becerisi ve yeteneği uygun kişileri belirleme.
+- **Üst yönetim:** Davranışıyla norm koyma.
+- **Sosyalleşme:** Yeni başlayanın kültüre uyum sağlaması.
+
+## Sosyalleşme aşamaları
+
+| Aşama | Ne olur? |
+|---|---|
+| 1. **Ön erişim** | Örgüte **katılmadan önce** öğrenilenler |
+| 2. **Karşılaşma** | Gerçekle yüzleşme, beklenti ile gerçeğin ayrışması |
+| 3. **Başkalaşım** | Değişme ve uyum sağlama |
+
+**Sonuçları:** verimlilik, örgüte bağlılık, kalma ya da ayrılma kararı.
+
+Not: Slaytta son çıktı "nihai karar" diye geçiyor; kalma ya da ayrılma diye açıklayan benim.
+
+## Kültür nasıl öğrenilir?
+
+| Unsur | Açıklama |
+|---|---|
+| **Hikâyeler** | Kurucular, kuralları yıkanlar, fakirlikten zenginliğe geçenler |
+| **Ritüeller / törenler** | Kilit değerleri pekiştiren, tekrar edilen faaliyetler |
+| **Maddi semboller** | Kimin önemli olduğunu, adaleti ve uygun davranışı gösterir |
+| **Dil** | Ekipman, müşteri, ürün için kullanılan özel terimler |
+
+---
+
+# Ders 11 — Yıldırma (Mobbing)
+
+*Kaynak: slayt (kayıt yok).*
+
+## Mobbing nedir?
+
+**Yıldırma:** Bir ya da birkaç kişinin bir çalışana **sistematik biçimde, sık sık ve belirli bir süre boyunca**, doğrudan ya da dolaylı saldırması; çalışanın bunu **ayrımcılık olarak hissetmesi** ve veriminin etkilenmesi.
+
+**Ayırt edici noktalar:** sistemli olması, sık tekrarlanması, belli bir süre sürmesi. Not: Buna göre tek seferlik bir tartışma mobbing sayılmaz.
+
+Üstler ile çalışanlar arasında da, **çalışanların kendi arasında da** olabilir.
+
+**Eş anlamlıları:** psikoterör, psikolojik taciz, duygusal saldırı, duygusal taciz, zorbalık.
+
+Slayttaki söz: "Adamı delirtir dama çıkarırlar, sonra deli dama çıktı diye bütün köyü başına toplarlar."
+
+## Tarihçe
+
+- **Konrad Lorenz (1960'lar, etholog):** Küçük hayvan gruplarının büyük bir hayvanın tehdidine verdiği tepki için kullandı.
+- **Heinemann (1972, İsveçli doktor):** Bir grup çocuğun **tek bir çocuğa** yaptığı yıkıcı hareketler için kullandı.
+
+## Beş yıldırma grubu
+
+| Grup | Örnek davranış |
+|---|---|
+| 1. **Kendini gösterme ve iletişim** | Sözünü kesme, bağırma, işini sürekli eleştirme, tehdit, telefonla rahatsız etme |
+| 2. **Sosyal ilişkiler** | Konuşmama, ayrı odaya koyma, yokmuş gibi davranma |
+| 3. **İtibar** | Dedikodu, asılsız söylenti, alay, taklit, küçültücü isim takma |
+| 4. **Yaşam kalitesi ve mesleki durum** | Görev vermeme, anlamsız iş verme, işini sürekli değiştirme, mali zarar |
+| 5. **Sağlık** | Ağır iş verme, şiddet tehdidi, fiziksel zarar, cinsel taciz |
+
+**Karışanlar:**
+- "Yokmuş gibi davranma" → sosyal ilişkiler
+- "Arkasından konuşma" → itibar
+- "Hiç özel görev vermeme" → mesleki durum
+- "Özgüvenini etkileyen iş yaptırma" → **itibar**
+
+## Yol açan faktörler
+
+| Faktör | Örnek |
+|---|---|
+| **Bireysel** | Saldırganın ve mağdurun özellikleri |
+| **Durumsal** | Cinsiyet eşitsizliği, iş güvensizliği, yöneticinin değişmesi, tüketiciye yönelik endüstri |
+| **Örgütsel** | Otoriter ve serbesiyetçi liderlik, değişim |
+| **Yönetsel** | Disiplin aracı olarak kullanma, aşırı hiyerarşi, kapalı kapı politikası, günah keçisi arama, eğitim eksikliği |
+| **Kültür ve iklim** | Stres, çatışma, iş rollerinin belirsizliği |
+| **Sosyal** | İçinde yaşanılan çevre |
+
+Dikkat: Liderlikte iki uç da risklidir: çok sert olan **otoriter** ve hiç karışmayan **serbesiyetçi**.
+
+## Nasıl yönetilir?
+
+- **Bireysel:** Güven ve bilinç geliştirme, stres yönetimi.
+- **Örgütsel:** Kültür ve iklimi yeniden tasarlama, etik değerler, çatışmaları yönetme, iş tasarımını değiştirme, örgüt politikaları, mağdurla iletişim, hukuki düzenleme.
